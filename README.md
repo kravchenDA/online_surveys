@@ -32,7 +32,7 @@
 
 ### 1. Клонировать репозиторий
 ```bash
-git clone https://github.com/твой_username/online_surveys.git
+git clone https://github.com/kravchenDA/online_surveys.git
 cd online_surveys
 ```
 
